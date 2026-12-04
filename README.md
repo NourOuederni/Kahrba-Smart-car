@@ -236,8 +236,6 @@ Try one of the 1.5 MB quantised models, run with `--no-display`, and close other
 
 <div align="center">
 
-Built by **[Hiba Essid](https://github.com/hiba-essid)**
-
 *Drive safe, little robot.* 🛑
 
 </div>
